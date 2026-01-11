@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Departamento de Tutorías</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Logo">
+  <h1>Departamento de Tutorías</h1>
+</header>
+
+<div class="container">
+
+  <button onclick="mostrar('registro')">Registro</button>
+  <button onclick="mostrar('seguimiento')">Seguimiento</button>
+  <button onclick="exportarExcel()">Exportar a Excel</button>
+
+  <!-- REGISTRO -->
+  <div id="registro" class="seccion activa">
+    <h2>Registro de canalización</h2>
+
+    <label>Docente</label>
+    <input id="docente">
+
+    <label>Unidad de aprendizaje</label>
+    <input id="unidad">
+
+    <label>Grupo</label>
+    <input id="grupo">
+
+    <label>Motivo</label>
+    <input id="motivo">
+
+    <label>Fecha</label>
+    <input type="date" id="fecha">
+
+    <h3>Alumnos canalizados</h3>
+
+    <div id="alumnos">
+      <div class="alumno">
+        <input placeholder="Nombre del alumno">
+        <input placeholder="Matrícula">
+      </div>
+    </div>
+
+    <button onclick="agregarAlumno()">➕ Agregar otro alumno</button>
+    <br><br>
+    <button onclick="guardar()">Guardar canalización</button>
+  </div>
+
+  <!-- SEGUIMIENTO -->
+  <div id="seguimiento" class="seccion">
+    <h2>Seguimiento</h2>
+
+    <label>Filtrar por docente</label>
+    <input id="filtroDocente" onkeyup="cargarTabla()">
+
+    <table id="tabla">
+      <thead>
+        <tr>
+          <th>Docente</th>
+          <th>Unidad</th>
+          <th>Alumno</th>
+          <th>Matrícula</th>
+          <th>Grupo</th>
+          <th>Motivo</th>
+          <th>Fecha</th>
+          <th>Estatus</th>
+          <th>Retroalimentación</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

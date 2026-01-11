@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #003f88;
+  color: white;
+  padding: 15px 30px;
+}
+
+header img {
+  height: 60px;
+}
+
+.container {
+  padding: 30px;
+}
+
+button {
+  background-color: #f4c430;
+  color: #003f88;
+  border: none;
+  padding: 10px 16px;
+  margin-top: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.seccion {
+  display: none;
+  background: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 6px;
+}
+
+.activa {
+  display: block;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  max-width: 400px;
+  padding: 7px;
+  margin-top: 4px;
+}
+
+.alumno {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
